@@ -1,4 +1,4 @@
-## 🖥️ [Setting GRUB display resolution](https://github.com/vandalsoul/grub-tweaks#-topics)
+## 🖥️ [Setting GRUB display resolution](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
 
 ◻️ **First find your screen resolution**
 ```shell
@@ -17,7 +17,7 @@ xdpyinfo | awk '/dimensions/{print $2}'
   sudo grub2-mkconfig -o /boot/grub2/grub.cfg
   ```
 ***
-## 🖌️ [Using a custom background](https://github.com/vandalsoul/grub-tweaks#-topics)
+## 🖌️ [Using a custom background](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
 
 ◻️ **Make sure to have your background match any of the following resolution**
 
@@ -33,7 +33,7 @@ xdpyinfo | awk '/dimensions/{print $2}'
 
 ◻️ **Rename it as `background.jpg` or `background.png` (***the image extension must be same as in `theme.txt`***)**
 ***
-## 🔮 [Adding icons for Submenus](https://github.com/vandalsoul/grub-tweaks#-topics)
+## 🔮 [Adding icons for Submenus](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
 
 > **【 🚨 NOTE 】: *Make sure to make a backup of the following files just to be on the safe side* 😶**
   
@@ -96,7 +96,7 @@ menuentry --class memtest "Memory Test (64-bit UEFI)" {
   sudo grub2-mkconfig -o /boot/grub2/grub.cfg
   ```
 ***
-## 🛠 [Creating a custom Menu layout](https://github.com/vandalsoul/grub-tweaks#-topics)
+## 🛠 [Creating a custom Menu layout](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
 
 > 【 🚨 WARNING 】: This section edits crucial GRUB files, relies on a lot of reading, exact copying, and can involve some guesswork. It can leave your GRUB menu completely unusuable if performed incorrectly. Make backups of all files involved, and take great care when performing these actions!
 
@@ -142,10 +142,10 @@ menuentry "Kubuntu" --class kubuntu --class gnu-linux --class gnu --class os$men
 ◻️ **Once you're certain all your custom options work, you can finally remove the default entries. Create a new folder in `/etc/grub.d/` and move ( ❌ Not delete! ) any of the files beginning with 10 or higher into it, leaving your `40_custom` file. Run the command mentioned above again, reboot, and make sure GRUB displays correctly. If it has any errors, you've moved a file that affects more than just the menu entries. This may vary by your Distro, restore each file in turn until you find the one that fixes it again.**
 
 ***
-## 🐲 [Setting up GRUB theme in Kali Linux](https://github.com/vandalsoul/grub-tweaks#-topics)
+## 🐲 [Setting up GRUB theme in Kali Linux](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
 *Writing soon...*
 ***
-## 🎩 [Fix for GRUB theme not showing up](https://github.com/vandalsoul/grub-tweaks#-topics) ( Fedora, Ubuntu )
+## 🎩 [Fix for GRUB theme not showing up](https://github.com/vandalsoul/grub-tweaks/wiki#-topics) ( Fedora, Ubuntu )
 
 ◻️ **Edit the GRUB config file `/etc/default/grub`**
 ```shell
@@ -170,7 +170,7 @@ GRUB_ENABLE_BLSCFG=true   ㅤㅤ-->ㅤ GRUB_ENABLE_BLSCFG=false
   sudo grub2-mkconfig -o /boot/grub2/grub.cfg
   ```
 ***
-## 🎶 [Setting up GRUB init tunes](https://github.com/vandalsoul/grub-tweaks#-topics)
+## 🎶 [Setting up GRUB init tunes](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
 
 ◻️ **Edit the GRUB config file `/etc/default/grub`**
 
@@ -192,7 +192,7 @@ GRUB_ENABLE_BLSCFG=true   ㅤㅤ-->ㅤ GRUB_ENABLE_BLSCFG=false
   sudo grub2-mkconfig -o /boot/grub2/grub.cfg
   ```
 ***
-## ⁉ [Restoring a broken GRUB install](https://github.com/vandalsoul/grub-tweaks#-topics)
+## ⁉ [Restoring a broken GRUB install](https://github.com/vandalsoul/grub-tweaks/wiki#-topics)
   
 > **If you have somehow managed to break your GRUB installation, have lost your grub.d files, or just want to reinstall GRUB to start again from a fresh installation, this program will fully reinstall GRUB with all default settings.**
 

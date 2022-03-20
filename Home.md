@@ -8,4 +8,4 @@
 - [**Fix for GRUB theme not showing up**](https://github.com/vandalsoul/grub-tweaks/wiki/Grub-Tweaks#-fix-for-grub-theme-not-showing-up--fedora-ubuntu-) **( Fedora, Ubuntu )**
 - [**Setting up GRUB init tunes**](https://github.com/vandalsoul/grub-tweaks/wiki/Grub-Tweaks#-setting-up-grub-init-tunes) **💟 By @Mage102**
 - [**Restoring a broken GRUB install**](https://github.com/vandalsoul/grub-tweaks/wiki/Grub-Tweaks#-restoring-a-broken-grub-install) **💟 By @Jacksaur**
-***
+
